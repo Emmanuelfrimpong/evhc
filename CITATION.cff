@@ -6,7 +6,7 @@ abstract: >-
   low-voltage feeders, estimating hosting capacity under five charging
   strategies and four attacks on the coordination signal.
 authors:
-  - family-names: "Frimpong Nyamaah-Fuse"
+  - family-names: "Frimpong Nyamaah"
     given-names: "Emmanuel"
 version: "1.0.0"
 date-released: "2026-12-29"
