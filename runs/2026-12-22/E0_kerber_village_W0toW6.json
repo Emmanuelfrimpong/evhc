@@ -1,0 +1,106 @@
+{
+ "feeder": "kerber_village",
+ "numerical": {
+  "W0": {
+   "vmin": 2.511452456110952e-06,
+   "vmax": 1.022920022464291e-06,
+   "line_load": 9.53350056889235e-05,
+   "trafo_load": 0.23669689804776795,
+   "snapshots_converged": 600,
+   "snapshots_requested": 600,
+   "max_kw_per_home": 8.3,
+   "tier2_seconds_per_snapshot": 0.025105505386988324,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W1": {
+   "vmin": 4.221861877984345e-06,
+   "vmax": 1.112058849117581e-06,
+   "line_load": 0.00015146992819126126,
+   "trafo_load": 0.23662529799111098,
+   "snapshots_converged": 600,
+   "snapshots_requested": 600,
+   "max_kw_per_home": 8.3,
+   "tier2_seconds_per_snapshot": 0.024357674916585286,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W2": {
+   "vmin": 5.138115236391627e-06,
+   "vmax": 1.7866070474159557e-06,
+   "line_load": 0.0001860952017622708,
+   "trafo_load": 0.29549587401608335,
+   "snapshots_converged": 600,
+   "snapshots_requested": 600,
+   "max_kw_per_home": 8.3,
+   "tier2_seconds_per_snapshot": 0.02544673999150594,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W3": {
+   "vmin": 6.767189621892378e-06,
+   "vmax": 2.761778733595399e-06,
+   "line_load": 0.00023190320033705802,
+   "trafo_load": 0.36341943151016665,
+   "snapshots_converged": 600,
+   "snapshots_requested": 600,
+   "max_kw_per_home": 8.3,
+   "tier2_seconds_per_snapshot": 0.028622177044550577,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W4": {
+   "vmin": 6.539619674783559e-06,
+   "vmax": 4.915177587383468e-06,
+   "line_load": 0.0002445824124919227,
+   "trafo_load": 0.47115344371002266,
+   "snapshots_converged": 600,
+   "snapshots_requested": 600,
+   "max_kw_per_home": 8.3,
+   "tier2_seconds_per_snapshot": 0.02807289958000183,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W5": {
+   "vmin": 5.386699075904389e-06,
+   "vmax": 9.669677002888122e-06,
+   "line_load": 0.00018289017322814516,
+   "trafo_load": 0.6709105597288385,
+   "snapshots_converged": 600,
+   "snapshots_requested": 600,
+   "max_kw_per_home": 8.3,
+   "tier2_seconds_per_snapshot": 0.026931758721669516,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W6": {
+   "vmin": 2.2581132545496096e-05,
+   "vmax": 2.0302915056613635e-05,
+   "line_load": 0.001417064370748733,
+   "trafo_load": 0.9342344721586073,
+   "snapshots_converged": 600,
+   "snapshots_requested": 600,
+   "max_kw_per_home": 8.3,
+   "tier2_seconds_per_snapshot": 0.028232341210047404,
+   "pass_voltage": true,
+   "pass_loading": true
+  }
+ },
+ "checks": {
+  "hc_S0_by_weakness": {
+   "W0": 1.0,
+   "W1": 1.0,
+   "W2": 1.0,
+   "W3": 0.8947368421052632,
+   "W4": 0.6403508771929824,
+   "W5": 0.41854636591478694,
+   "W6": 0.2543859649122807
+  },
+  "hc_nonincreasing_in_weakness": true,
+  "rho0_equals_noattack": true,
+  "A4_full_equals_S0": true,
+  "violation_prob_nondecreasing_S0_W2": true
+ },
+ "stress_max_kw_per_home": 8.3,
+ "pass_all": true
+}

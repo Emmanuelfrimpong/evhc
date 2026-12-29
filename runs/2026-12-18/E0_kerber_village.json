@@ -1,0 +1,64 @@
+{
+ "feeder": "kerber_village",
+ "numerical": {
+  "W0": {
+   "vmin": 2.558921400219738e-06,
+   "vmax": 1.1303644816829106e-06,
+   "line_load": 8.947810512438537e-05,
+   "trafo_load": 0.23657046196223064,
+   "tier2_seconds_per_snapshot": 0.024172844886779784,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W1": {
+   "vmin": 3.7399931807069464e-06,
+   "vmax": 1.2153213373444771e-06,
+   "line_load": 0.0001506110692091056,
+   "trafo_load": 0.23656864926029186,
+   "tier2_seconds_per_snapshot": 0.024227465987205505,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W2": {
+   "vmin": 4.779464225279639e-06,
+   "vmax": 1.9155381631996704e-06,
+   "line_load": 0.0001841686740391424,
+   "trafo_load": 0.2953452182180385,
+   "tier2_seconds_per_snapshot": 0.02483359396457672,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W3": {
+   "vmin": 5.929567951090675e-06,
+   "vmax": 3.0130502084446675e-06,
+   "line_load": 0.0002317170853913808,
+   "trafo_load": 0.3629326071485792,
+   "tier2_seconds_per_snapshot": 0.025553610920906068,
+   "pass_voltage": true,
+   "pass_loading": true
+  },
+  "W4": {
+   "vmin": 6.278040811658059e-06,
+   "vmax": 4.930268287184347e-06,
+   "line_load": 0.00019528999455786789,
+   "trafo_load": 0.4710395576856712,
+   "tier2_seconds_per_snapshot": 0.025201555490493775,
+   "pass_voltage": true,
+   "pass_loading": true
+  }
+ },
+ "checks": {
+  "hc_S0_by_weakness": {
+   "W0": 1.0,
+   "W1": 1.0,
+   "W2": 0.9605263157894737,
+   "W3": 0.7017543859649122,
+   "W4": 0.45614035087719296
+  },
+  "hc_nonincreasing_in_weakness": true,
+  "rho0_equals_noattack": true,
+  "A4_full_equals_S0": true,
+  "violation_prob_nondecreasing_S0_W2": true
+ },
+ "pass_all": true
+}

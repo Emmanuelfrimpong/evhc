@@ -1,0 +1,80 @@
+{
+ "exp": "E4",
+ "feeder": "kerber1",
+ "days": 500,
+ "seeds": 10,
+ "strategies": [
+  "S1",
+  "S2",
+  "S3"
+ ],
+ "weakness": [
+  "W3",
+  "W4"
+ ],
+ "tier": 1,
+ "settings": {
+  "feeder": "kerber1",
+  "charger_kw": 7.4,
+  "bg_voltage": 1.0,
+  "n_days": 500,
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
+  ],
+  "alpha": [
+   0.01,
+   0.05,
+   0.1
+  ],
+  "limits": {
+   "v_min": 0.9,
+   "v_max": 1.1,
+   "line_max": 100.0,
+   "trafo_max": 100.0
+  },
+  "ev": {
+   "arrival_means": [
+    18.5,
+    21.0
+   ],
+   "arrival_sds": [
+    1.2,
+    1.0
+   ],
+   "arrival_weights": [
+    0.65,
+    0.35
+   ],
+   "arrival_lo": 16.0,
+   "arrival_hi": 24.0,
+   "arrival_shift": 0.0,
+   "arrival_spread": 1.0,
+   "energy_scale": 1.0,
+   "dwell_mode": "dataset",
+   "depart_cap_clock": 8.0
+  },
+  "base": {
+   "kw_per_home": 1.0,
+   "level": null,
+   "sigma_hour": 0.2,
+   "sigma_home_day": 0.2,
+   "daytype": "all"
+  },
+  "tariff": {
+   "cheap_start_clock": 22.0,
+   "cheap_end_clock": 6.0
+  },
+  "delay_hours": 2,
+  "tier": 1
+ },
+ "seconds": 499.3
+}
