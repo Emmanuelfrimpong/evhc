@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper."
+title: "evhc: EV hosting capacity under a compromised coordination signal"
+abstract: >-
+  Monte Carlo simulation of residential electric-vehicle charging on weak
+  low-voltage feeders, estimating hosting capacity under five charging
+  strategies and four attacks on the coordination signal.
+authors:
+  - family-names: "Frimpong Nyamaah-Fuse"
+    given-names: "Emmanuel"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: MIT
+repository-code: "https://github.com/Emmanuelfrimpong/evhc"
+keywords:
+  - electric vehicles
+  - hosting capacity
+  - low-voltage distribution
+  - smart charging
+  - cyber-physical security
